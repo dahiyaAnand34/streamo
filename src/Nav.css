@@ -1,0 +1,146 @@
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.nav-upper {
+    height: 60px;
+    width: 90%;
+    position: absolute;
+    z-index: 100;
+}
+
+.link-list {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    font-weight: 400;
+}
+
+.link-list li a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: bolder;
+    padding: 5px;
+}
+
+.link-list li a:hover {
+    box-shadow: 0px 3px 0px 0px red;
+    color: blue;
+    text-shadow: -3px -3px 3px rgb(239, 239, 240);
+    transition-duration: 500ms;
+    transition-timing-function: ease-in-out;
+}
+
+.search-result {
+    position: absolute;
+    height: 400px;
+    width: 500px;
+}
+
+.search-results {
+    position: absolute;
+    z-index: 1000;
+    height: auto;
+    width: auto;
+    max-height: 500px;
+    overflow-y: auto;
+    top: 100px;
+    left: 200px;
+    border-radius: 20px;
+    background-color: rgb(3, 3, 20);
+}
+
+.search-i {
+    height: 25px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    right: 10px;
+    font-size: large;
+    font-weight: bold;
+    background-color: whitesmoke;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    animation-name: lauda;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+}
+
+.search-i:hover {
+    box-shadow: 0px 0px 20px 0px red;
+}
+
+.search-item {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px;
+    gap: 10px;
+}
+
+.search-item img {
+    height: 350px;
+    width: 150px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+#lauda {
+    background-color: whitesmoke;
+    border-radius: 10px;
+    color: black;
+    font-size: large;
+    font-weight: bold;
+    height: 25px;
+    padding: 5px;
+}
+
+/* NEW MOVIE CONTENT */
+
+.movie-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 350px;
+}
+
+.release-date {
+    color: red;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+/* ABOUT MOVIE */
+
+.sumery2 {
+    position: static;
+    list-style: none;
+    margin: 10px 0;
+    padding: 5px;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: rgba(10, 10, 10, 0.9);
+}
+
+#sum-detail2 {
+    display: inline-block;
+    padding: 8px;
+    border-radius: 10px;
+    font-weight: 700;
+    border: solid 1px blue;
+    background-color: rgb(248, 242, 242);
+    color: black;
+    box-shadow: 8px 0px 20px 0px black;
+}
+
+.movie-overview {
+    color: white;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 12px;
+    max-width: 350px;
+}
