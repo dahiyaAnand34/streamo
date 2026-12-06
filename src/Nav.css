@@ -81,10 +81,12 @@
 }
 
 .search-item img {
-    height: 350px;
+    height: 210px;
     width: 150px;
     border-radius: 20px;
     object-fit: cover;
+    border: solid 1px red;
+    box-shadow: 0px 0px 10px 0px red;
 }
 
 #lauda {

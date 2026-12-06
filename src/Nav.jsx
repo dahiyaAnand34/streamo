@@ -85,20 +85,6 @@ function Nav() {
                                     RELEASE DATE: {movie.release_date || "Not Available"}
                                 </h5>
 
-                                {/* ABOUT MOVIE */}
-
-                                <details className="sumery2">
-
-                                    <summary id="sum-detail2">
-                                        ABOUT MOVIE
-                                    </summary>
-
-                                    <p className="movie-overview">
-                                        {movie.overview || "Overview Not Available"}
-                                    </p>
-
-                                </details>
-
                             </div>
 
                         </div>

@@ -1,4 +1,3 @@
-import { SearchMovies } from "../data/Api.js";
 import "./New.css";
 import { useState, useEffect } from "react";
 import { NewMovies } from "../data/Api.js";
@@ -13,7 +12,6 @@ function New() {
             setMovies(data);
         });
     }, []);
-
     return (
         <>
             <Nav />

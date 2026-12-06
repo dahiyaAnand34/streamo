@@ -1,4 +1,3 @@
-
 const API_KEY = "8b04300c4c9959f87c396ee598264dd7";
 
 // Popular Hindi Movies
